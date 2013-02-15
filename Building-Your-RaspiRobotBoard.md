@@ -6,11 +6,14 @@ The RaspiRobotBoard comes as a kit of components that you have to assemble yours
 
 The following components are included in your kit:
 
-| Part | Quantity |
+ Part | Quantity 
+---|---
 
-| R1, R2, R5 | 3 | 270Ω resistor (red, purple, brown stripes) |
+ R1, R2, R5 | 3 | 270Ω resistor (red, purple, brown stripes) 
 
-| R3, R4, R7, R8 | 4 | 1kΩ resistor (brown, black, red stripes) |
+ R3, R4, R7, R8 | 4 | 1kΩ resistor (brown, black, red stripes) 
+
+
 
 R6                           1         470Ω resistor (yellow, purple, brown stripes)
 
