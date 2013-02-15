@@ -48,7 +48,7 @@ rr.get_range_inch()
 rr.sw1_closed()
 ```
 
-You can see a video of this here:
+You can see a video of this [here](http://www.youtube.com/watch?v=kRpW7PJ2vDc):
 
-![Video](http://www.youtube.com/watch?v=kRpW7PJ2vDc)
+
 
