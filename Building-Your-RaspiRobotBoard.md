@@ -85,3 +85,24 @@ Soldering the header pins into place can be a bit tricky. Pushing a bit of adhes
 
 ![Headers](https://github.com/simonmonk/wiki_images/blob/master/header%20pins.jpg?raw=true)
 
+### Step 8. Solder the header sockets
+
+Soldering the header sockets is very similar to soldering the header pins. Again, adhesive putty will keep the headers in place while you solder them.
+
+![Header Sockets](https://github.com/simonmonk/wiki_images/blob/master/header%20sockets%204way.jpg?raw=true)
+
+### Step 9. Fit the large Capacitors C1 and C2
+
+These capacitors have a longer positive lead and a shorter negative one. Make sure that the negative lead goes to the hole marked with a '-' sign. 
+
+![Large Caps](https://github.com/simonmonk/wiki_images/blob/master/large%20caps.jpg?raw=true)
+
+### Step 10. Fit the Voltage Regulator
+
+Make sure that the voltage regulator is the correct way around, with the bare metal side towards the middle of the board.
+
+![V-reg](https://github.com/simonmonk/wiki_images/blob/master/v-reg.jpg?raw=true)
+
+### What Next?
+
+So now that your board is fully assembled, you can test it by following this tutorial.
