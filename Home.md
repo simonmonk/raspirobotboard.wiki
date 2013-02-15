@@ -1,5 +1,7 @@
 This is the Wiki for both the Python Library for using the RaspiRobotBoard and the board itself.
 
+![Board on a Pi](https://github.com/simonmonk/wiki_images/blob/master/board%20on%20a%20pi.jpg?raw=true)
+
 [The RaspiRobotBoard is available through Sparkfun.](https://www.sparkfun.com/products/11561)
 
 ![sgdf](https://github.com/simonmonk/wiki_images/blob/master/02%20gpio.jpg?raw=true)
