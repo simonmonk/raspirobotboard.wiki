@@ -4,8 +4,6 @@ This is the Wiki for both the Python Library for using the RaspiRobotBoard and t
 
 [The RaspiRobotBoard is available through Sparkfun.](https://www.sparkfun.com/products/11561)
 
-![sgdf](https://github.com/simonmonk/wiki_images/blob/master/02%20gpio.jpg?raw=true)
-
 The RaspiRobotBoard is an expansion board for the Raspberry Pi that gives you everything you need to turn the Raspberry Pi into a robot controller.
 
 * Open Source Hardware
