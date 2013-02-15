@@ -1,4 +1,4 @@
-[Construction](https://github.com/simonmonk/raspirobotboard/wiki/Building-Your-RaspiRobotBoard)
+[Construction](https://github.com/simonmonk/raspirobotboard/wiki/Building-Your-RaspiRobotBoard) | [Getting Started](https://github.com/simonmonk/raspirobotboard/wiki/Tutorial-01---Getting-Started)
 
 
 This is the Wiki for both the Python Library for using the RaspiRobotBoard and the board itself.
