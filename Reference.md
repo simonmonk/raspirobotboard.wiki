@@ -58,7 +58,7 @@ while True:
 ### Open Collector Outputs
 The RaspiRobotBoard has two low-power open collector outputs. These can each source up to 25mA and so are suitable for driving LEDs with series resistors. They can also be used to drive transistors and other external electronics. They are buffered and therefore protect the Raspberry Pi' s processor.
 
-![OCs](https://github.com/simonmonk/wiki_images/blob/master/ref%20-%20raspiRobotBoard%20OC.jpg)
+![OCs](https://github.com/simonmonk/wiki_images/blob/master/ref%20-%20raspiRobotBoard%20OC.jpg?raw=true)
 
 To turn the Open Collector output on or off use the commands set_oc1 and set_oc2 as shown below:
 
