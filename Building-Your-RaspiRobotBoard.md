@@ -1,4 +1,4 @@
-The RaspiRobotBoard comes as a kit of components that you have to assemble yourself. This means there is some soldering to be done. However, construction is pretty easy. There are no difficult surface mout components to solder. It should not take yoyu longer than half an hour to make the board.
+The RaspiRobotBoard comes as a kit of components that you have to assemble yourself. This means there is some soldering to be done. However, construction is pretty easy. There are no difficult surface mout components to solder. It should not take you longer than half an hour to make the board.
 
 **First of all, two rules when using the RaspiRobotBoard. If you break either of these rules, there is a good chance your Raspberry Pi will be damaged.**
 
@@ -32,3 +32,17 @@ L, R  |  1  | 2 x 2 way screw terminals slotted together
 GPIO socket | 1 |  2 x 13 way socket
 PCB   |  1 | RaspiRobotBoard PCB
 
+
+### Step 2. Solder the GPIO Socket
+
+Start by soldering the big GPIO socket onto the board. 
+
+Remember that this will be on the opposite side of the board from all the other components.
+
+Start by soldering just one pin, and make sure that the socket is level and fits tight to the PCB before you solder the rest of the pins.
+
+![GPIO socket](https://github.com/simonmonk/wiki_images/blob/master/02%20gpio.jpg?raw=true)
+
+When you have soldered all the connections, turn it over to see the bottom of the board. It should look like this:
+
+![GPIO Soldered](https://github.com/simonmonk/wiki_images/blob/master/03%20gpio.jpg?raw=true)
