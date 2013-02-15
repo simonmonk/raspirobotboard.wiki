@@ -1,7 +1,11 @@
-[The board itself is available through Sparkfun.](https://www.sparkfun.com/products/11561)
+This is the Wiki for both the Python Library for using the RaspiRobotBoard and the board itself.
+
+[The RaspiRobotBoard is available through Sparkfun.](https://www.sparkfun.com/products/11561)
 
 The RaspiRobotBoard is an expansion board for the Raspberry Pi that gives you everything you need to turn the Raspberry Pi into a robot controller.
 
+* Open Source Hardware
+* 5% of my profits to Raspberry Pi Foundation
 * Dual Bi-directional Motor Control
 * Voltage Regulator powers Raspberry Pi from Batteries (7-12V)
 * 2 x Open collector outputs (25mA)
@@ -11,4 +15,3 @@ The RaspiRobotBoard is an expansion board for the Raspberry Pi that gives you ev
 * 3.3V I2C connector
 * Open Source Hardware design (files to be released Nov 2012)
 * Simple to use Python library module
-* 5% of my profits to Raspberry Pi Foundation
