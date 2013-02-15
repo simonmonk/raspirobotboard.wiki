@@ -8,10 +8,8 @@ The following components are included in your kit:
 
  Part | Quantity 
 ---|---
-
- R1, R2, R5 | 3 | 270Ω resistor (red, purple, brown stripes) 
-
- R3, R4, R7, R8 | 4 | 1kΩ resistor (brown, black, red stripes) 
+R1, R2, R5 | 3 | 270Ω resistor (red, purple, brown stripes) 
+R3, R4, R7, R8 | 4 | 1kΩ resistor (brown, black, red stripes) 
 
 
 
