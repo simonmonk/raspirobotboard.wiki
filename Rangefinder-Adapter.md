@@ -15,3 +15,14 @@ The adaptor only has two components, a PNP (Note NPN will not work) transistor a
 Here is the schematic:
 
 ![Schematic](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_schem.png)
+
+Here is the stripboard layout:
+
+![Stripboard](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_stripboard.png)
+
+The choice of transistor is not critical as long as it is a bipolar PNP transistor, such as the 2N2907 or BC309.
+
+If you have not used stripboard (aka protoboard or Veroboard(TM)) before it is not hard and here are some detailed instructions to help.
+
+## Step 1. Cut the board to size
+Cut a 
