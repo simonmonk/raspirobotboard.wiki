@@ -71,3 +71,6 @@ That's it!
 You can now attach the rangefinder to your RaspiRobotBoard.
 
 ![Done](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_7.jpg)
+
+
+To test it out, see the getting started tutorial. [Tutorial 01](https://github.com/simonmonk/raspirobotboard/wiki/Tutorial-01---Getting-Started)
