@@ -44,4 +44,30 @@ Using the image below as a guide, use a drill bit (just twist it between thumb a
 
 ![Cut Tracks](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_1.jpg)
 
-## Step 4. 
+## Step 4. Solder the Headers
+Making sure that you have the stripboard the right way around (check the stripboard diagram above) solder the pin headers to one side and the header socket to the other.
+
+![Headers](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_3.jpg)
+
+## Step 5. Solder the Link
+Cut about half of one of the resistor's leads off. You can use this to make the link that must be soldered between tracks 1 and 2 on the left of the board.
+
+Snip off the excess wire.
+
+![Link](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_4.jpg)
+
+## Step 6. Solder the Transistor
+Make sure that you have the transistor with the curved part of its body to the left, towards the pin header and solder the three leads in place.
+
+![Tr](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_5.jpg)
+
+## Step 7. Solder the Resistor
+The resistor is soldered in vertically as shown below. It does not matter which way round the leads go.
+
+![Resistor](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_6.jpg)
+
+That's it!
+
+You can now attach the rangefinder to your RaspiRobotBoard.
+
+![Done](https://github.com/simonmonk/wiki_images/raw/master/rr_serial_7.jpg)
