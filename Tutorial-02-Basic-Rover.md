@@ -25,14 +25,14 @@ When connected to the Pi by SSH, start an editor session by sending the command:
 
 Then paste the following code into it:
 
-`from raspirobotboard import *
-import pygame
-import sys
-from pygame.locals import *
+    from raspirobotboard import *
+    import pygame
+    import sys
+    from pygame.locals import *
 
-rr = RaspiRobot()
+    rr = RaspiRobot()
 
-pygame.init()
+    pygame.init()
 screen = pygame.display.set_mode((640, 480))
 
 pygame.display.set_caption('RaspiRobot')
@@ -64,7 +64,7 @@ while True:
                 rr.stop()
                 rr.set_led1(False)
                 rr.set_led2(False)
-`
+
 
 To run the program, type:
 
