@@ -1,8 +1,8 @@
 This tutorial shows you how to build on Tutorial 02, to control your rover using the wireless accelerometer feature of the Chronos EZ-430 watch. Raise your hand and the rover starts moving forwards, lower it and it stops, rotate your wrist to the left and the rover turns left, rotate it to the right and the rover turns right!
 
-Here is a Youtube video of the rover in action.
+![Watch Bot](https://github.com/simonmonk/wiki_images/raw/master/watch_bot.JPG)
 
-***** vid
+Here is a Youtube video of the rover in action: http://youtu.be/T_NB44FhRIo
 
 And here is a video of it on the bench: http://youtu.be/-qHpqYByu_8
 
@@ -69,4 +69,3 @@ Install and run this program on your Raspberry Pi over SSH (see Tutorial 02).
 		  rr.set_motors((left_duty * go > i), 0, (right_duty * go > i), 0)
 	
 	  time.sleep(0.1)
-
