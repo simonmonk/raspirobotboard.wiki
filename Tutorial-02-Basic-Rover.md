@@ -7,6 +7,7 @@ This project is also one of the projects in my book 'Programming Raspberry Pi: G
 Here are a couple of YouTube videos of this. One that I and one from James Dinsmore:
 
 http://www.youtube.com/watch?v=IO8a-2lrSns
+
 http://www.youtube.com/watch?v=7oTjEB-Maeg
 
 Before you start, assemble your Magician Chassis, and follow Tutorial 01 Getting Started.
