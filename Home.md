@@ -1,7 +1,7 @@
 [Construction](https://github.com/simonmonk/raspirobotboard/wiki/Building-Your-RaspiRobotBoard) | [Getting Started](https://github.com/simonmonk/raspirobotboard/wiki/Tutorial-01---Getting-Started) | [Reference](https://github.com/simonmonk/raspirobotboard/wiki/Reference) | [Rangefinder Adaptor](https://github.com/simonmonk/raspirobotboard/wiki/Rangefinder-Adapter) | [Tutorials](https://github.com/simonmonk/raspirobotboard/wiki/Tutorials)
 
 
-This is the Wiki for both the Python Library for using the RaspiRobotBoard and the board itself.
+This is the Wiki for both the Python Library for using the RaspiRobotBoard and the board itself.  
 
 ![Board on a Pi](https://github.com/simonmonk/wiki_images/blob/master/board%20on%20a%20pi.jpg?raw=true)
 
