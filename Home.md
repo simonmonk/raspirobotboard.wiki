@@ -20,3 +20,5 @@ The RaspiRobotBoard is an expansion board for the Raspberry Pi that gives you ev
 * 3.3V I2C connector
 * Open Source Hardware design (files to be released Nov 2012)
 * Simple to use Python library module
+
+A [node.js package](http://github.com/jackwilsdon/RaspiRobot) is also available.
