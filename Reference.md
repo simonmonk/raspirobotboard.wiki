@@ -60,10 +60,15 @@ The RaspiRobotBoard has two low-power open collector outputs. These can each sou
 
 ![OCs](https://github.com/simonmonk/wiki_images/blob/master/ref%20-%20raspiRobotBoard%20OC.jpg?raw=true)
 
-To turn the Open Collector output on or off use the commands set_oc1 and set_oc2 as shown below:
-
-set_oc1(True)
-set_oc1(False)
+To turn the Open Collector OC1 output on just do:
+```
+rr.set_oc1(True)
+```
+To turn it off again do:
+```
+rr.set_oc1(False)
+```
+To control OC2, substitute oc2 in place of oc1.
 
 ### Motor (High Level Interface)
 There are two levels of command for controlling the motors. There is a high level interface that assumes that the motors are connected to wheels on a rover. These commands are forward, reverse, left, right and stop.
