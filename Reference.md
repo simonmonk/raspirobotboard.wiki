@@ -38,7 +38,7 @@ To control LED2 just do the same thing but using setLED2.
 ### Switch Inputs
 The RaspiRobotBoard has two switch inputs that can be connected to the board. 
 
-![Switch Inputs](https://github.com/simonmonk/wiki_images/blob/master/ref%20-%20raspiRobotBoard%20OC.jpg?raw=true)
+![Switch Inputs](https://github.com/simonmonk/wiki_images/blob/master/ref%20-%20raspiRobotBoard%20switches.jpg?raw=true)
 
 The sw1_closed() and sw2_closed() functions return true if the contacts for that switch are closed. By default, the switches are open. You can test out closing the switch by shorting the two contacts with a screwdriver.
 
