@@ -57,7 +57,7 @@ When those resistors have been soldered, flip the board over and it should look 
 
 ![Resistors 2](https://github.com/simonmonk/wiki_images/blob/master/03_resistors_2.jpg?raw=true)
 
-Repeat this for the remainder of the resistors. Note, we have yet to solder R6 in the picture below.
+Repeat this for the remainder of the resistors. Note, we have yet to solder R6 in the picture below. That is just an error in the photograph. You can solder it in now.
 
 ![Resistors 3](https://github.com/simonmonk/wiki_images/blob/master/03_resistors_3.jpg?raw=true)
 
