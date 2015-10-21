@@ -77,37 +77,3 @@ To test it out, see the getting started tutorial. [Tutorial 01](https://github.c
 
 
 
-Hello, this is Tom Bonar from MaxBotix Inc.
-
-In 2012 we released the [HRLV-MaxSonar-EZ](http://www.maxbotix.com/Ultrasonic_Sensors/High_Resolution_Sensors.htm) sensors that have a solderable jumper pad that switch the serial output between RS232 and TTL. If the jumper pad is soldered the serial output is TTL, and if the jumper pad is not soldered the serial output is RS232.  This may be more desirable for applications in which there are space limitations where the adapter mentioned can not be used.
-
-The HRLV-MaxSonar-EZ sensors also feature a higher noise tolerance and 1mm resolution.
-
-Please let me know if you have any questions.
-
-Best regards,
-
-Tom Bonar
-
-Technical Support
-
-
-of MaxBotix Inc.
-
-Phone: (218) 454-0766
-
-Fax: (218) 454-0768
-
-Email: thomas@maxbotix.com
-
-Web: www.maxbotix.com
-
-
-Follow us on Facebook at: http://www.facebook.com/pages/MaxBotix-Inc/125159384204938
-
-Technical support and sales are subject to
-the terms and conditions listed on our
-website at http://www.maxbotix.com/ MaxBotix,
-MaxSonar,EZ0, EZ1, EZ2, EZ3, EZ4, AE0, AE1,
-AE2, AE3, AE4, WR1, WRA1, and WRLA1 are
-trademarks of MaxBotix Inc.
